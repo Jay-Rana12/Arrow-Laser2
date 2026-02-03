@@ -1,0 +1,89 @@
+/* Quote Modal Specific Styles */
+.quote-modal-content {
+    background-color: var(--white);
+    margin: 5% auto;
+    /* 5% from the top and centered */
+    padding: 2.5rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.5);
+    animation: slideDown 0.4s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.quote-header {
+    margin-bottom: 2rem;
+    text-align: center;
+    border-bottom: 2px solid var(--gray-100);
+    padding-bottom: 1rem;
+}
+
+.quote-header h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.quote-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: var(--gray-700);
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.quote-close:hover {
+    color: var(--accent-color);
+}
+
+/* Reuse existing form styles but ensure specificity */
+.quote-modal-content .form-group {
+    margin-bottom: 1.25rem;
+}
+
+.quote-modal-content label {
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.quote-modal-content input,
+.quote-modal-content select,
+.quote-modal-content textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--gray-200);
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.quote-modal-content input:focus,
+.quote-modal-content select:focus,
+.quote-modal-content textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+.quote-modal-content button[type="submit"] {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
